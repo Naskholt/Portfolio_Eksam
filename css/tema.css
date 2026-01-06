@@ -1,0 +1,271 @@
+.page-title {
+  margin: 20px 0 8px;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--the-orange);
+}
+.section-kicker {
+  margin: 14px 0 10px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.section-title {
+  margin: 34px 0 30px;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.formål {
+  margin: 0 0 10px;
+  line-height: 1.55;
+}
+
+.formål strong {
+  color: var(--the-orange);
+}
+
+.reflection-section strong {
+  color: var(--the-orange);
+}
+
+.link {
+  color: var(--the-orange);
+  text-decoration: none;
+}
+.link:hover {
+  filter: brightness(1.2);
+}
+
+.process-link {
+  display: block;
+  color: var(--the-orange);
+  text-decoration: none;
+  margin-bottom: 14px;
+  text-align: center;
+}
+.process-link:hover {
+  filter: brightness(1.2);
+}
+
+.img-box {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: var(--the-grey);
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.square {
+  aspect-ratio: 1 / 1;
+  height: auto;
+}
+
+.Overblik {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--the-orange);
+}
+
+.hero-right .img-box {
+  aspect-ratio: 2 / 1;
+  margin-top: 20px;
+}
+
+.image-row {
+  margin-top: 16px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.description {
+  font-size: 14px;
+  margin-top: 6px;
+  text-align: center;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.step {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+}
+
+.step .img-box {
+  transition: opacity 0.3s ease;
+}
+
+.step .img-box:hover {
+  opacity: 0.65;
+}
+
+.step-number {
+  color: var(--the-orange);
+  font-weight: 800;
+  margin-top: 4px;
+  font-size: 26px;
+}
+
+.cards-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 10px;
+}
+.cs-heading {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.cs-label {
+  text-align: center;
+  font-size: 18px;
+  color: var(--the-orange);
+  margin: 0 0 10px;
+  font-weight: 600;
+}
+
+.split-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #242121;
+}
+
+.split-img {
+  width: 100%;
+  height: 100%;
+  min-height: 120px;
+  object-fit: contain;
+  display: block;
+}
+
+.split-text {
+  padding: 10px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.reflection-content {
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.reflection-section {
+  margin-bottom: 30px;
+}
+
+.reflection-section h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--the-orange);
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.reflection-section p {
+  font-size: 16px;
+  line-height: 2;
+  color: var(--the-lightgrey);
+}
+/* LIGHTBOX overlay */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.9);
+  z-index: 9999;
+  padding: 20px;
+}
+
+.lightbox.is-open {
+  display: flex;
+}
+
+.lightbox-img {
+  max-width: 90vw;
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid var(--the-grey);
+  background: #fff;
+  object-fit: contain;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--the-lightgrey);
+  background: var(--the-grey);
+  color: var(--the-orange);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  filter: brightness(1.15);
+}
+
+@media (min-width: 900px) {
+  .page-title {
+    font-size: 32px;
+  }
+  .section-title {
+    font-size: 28px;
+  }
+
+  .Overblik {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 22px;
+    align-items: start;
+  }
+
+  .formål {
+    max-width: 600px;
+  }
+
+  .cards-2 {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+  .image-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .image-row-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .process-steps {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+  }
+
+  .process-steps-6 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

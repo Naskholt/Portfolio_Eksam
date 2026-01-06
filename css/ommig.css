@@ -1,0 +1,130 @@
+/* Mobile First Styles */
+.about-me {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 22px 2px 60px;
+}
+
+.page-title {
+  margin: 20px 0 8px;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.about-me h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--the-orange);
+  margin-bottom: 20px;
+}
+
+.about-me p {
+  margin-bottom: 16px;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.about-me-text {
+  margin-bottom: 30px;
+}
+
+.about-me-image {
+  display: flex;
+  justify-content: center;
+}
+
+.about-me-image .img-box {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--the-orange);
+}
+
+/* Desktop Styles */
+@media (min-width: 900px) {
+  .page-title {
+    font-size: 32px;
+  }
+
+  .about-me {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 40px;
+    align-items: start;
+  }
+
+  .about-me-text {
+    margin-bottom: 0;
+  }
+
+  .about-me-image {
+    justify-content: flex-end;
+  }
+
+  .about-me-image .img-box {
+    width: 300px;
+    height: 300px;
+  }
+}
+
+.website-designs {
+  padding: 40px 0 60px;
+  overflow: hidden;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0 32px 30px;
+}
+
+.horizontal-gallery {
+  display: flex;
+  gap: 20px;
+  padding: 20px 32px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: var(--the-orange) var(--the-grey);
+}
+
+.horizontal-gallery::-webkit-scrollbar {
+  height: 8px;
+}
+
+.horizontal-gallery::-webkit-scrollbar-track {
+  background: var(--the-grey);
+  border-radius: 10px;
+}
+
+.horizontal-gallery::-webkit-scrollbar-thumb {
+  background: var(--the-orange);
+  border-radius: 10px;
+}
+
+.horizontal-gallery img {
+  height: 400px;
+  width: auto;
+  flex-shrink: 0;
+  border-radius: 8px;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.horizontal-gallery img:hover {
+  transform: scale(1.05);
+}
+
+@media (min-width: 900px) {
+  .section-title {
+    font-size: 32px;
+  }
+
+  .horizontal-gallery img {
+    height: 500px;
+  }
+}
